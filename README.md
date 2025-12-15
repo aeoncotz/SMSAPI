@@ -1,4 +1,4 @@
-# KOLLEGE API
+# SMS API
 
 [![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](https://choosealicense.com/licenses/mit/)
 
@@ -57,7 +57,7 @@ You'll need to add an HOD manually.
 
 Request Method: **POST**  
 Request Address: **<http://localhost:3500/staff>**  
-    // the port should be where you host the server, 3500 by default, and not the react port i.e, 3000
+ // the port should be where you host the server, 3500 by default, and not the react port i.e, 3000
 Request Body:
 
 ```javascript
